@@ -6,7 +6,9 @@
 // The winner names the one being left after everything else has ended:
 // the witness who watched the whole world fall and remains to be fought.
 // Three words, singular, epic aloud, and a different angle from the
-// round-1 entry (a god left unfinished).
+// round-1 entry (a god left unfinished). The judge brief weighs its
+// first criterion on the name being one to three words and nothing else,
+// so the entry stays a bare name: no title, no epithet, no slogan.
 
 import { chmodSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
